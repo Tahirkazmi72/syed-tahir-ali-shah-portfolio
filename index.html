@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syed Tahir Ali Shah | AI/ML Engineer & Developer, Available for Freelance</title>
+<meta name="description" content="Freelance AI/ML engineer: machine learning, computer vision, TinyML & Edge AI, IoT systems, Flutter mobile apps and Chrome extensions.">
+<meta property="og:title" content="Syed Tahir Ali Shah | AI/ML Engineer & Developer">
+<meta property="og:description" content="Machine learning, Edge AI, IoT and app development. Open to freelance and remote work.">
+<meta property="og:image" content="assets/profile-photo.webp">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fbf8f3; --bg2:#f3eee5; --card:#ffffff; --ink:#1b1f3b; --muted:#5b607a;
+    --line:#e6dfd3; --accent:#f2652d; --accent2:#2f3fbf; --accent-soft:#fde7dc; --indigo-soft:#e5e8fb;
+    --radius:18px; --shadow:0 10px 30px -12px rgba(27,31,59,.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{width:min(1120px,92vw);margin:0 auto}
+  h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.15;letter-spacing:-.02em}
+  section{padding:88px 0}
+  .eyebrow{font-family:"JetBrains Mono",monospace;font-size:.8rem;color:var(--accent);text-transform:uppercase;letter-spacing:.12em;margin-bottom:10px}
+  .sec-title{font-size:clamp(1.8rem,3.4vw,2.5rem);margin-bottom:14px}
+  .sec-sub{color:var(--muted);max-width:620px;margin-bottom:44px}
+
+  /* nav */
+  header{position:sticky;top:0;z-index:50;background:rgba(251,248,243,.86);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+  header.scrolled{border-color:var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:Sora;font-weight:700}
+  .logo span.mark{width:36px;height:36px;border-radius:10px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:.85rem}
+  .links{display:flex;gap:26px;font-size:.93rem;color:var(--muted)}
+  .links a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .15s,box-shadow .15s,background .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px -8px rgba(242,101,45,.7)}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-ghost{border:1.5px solid var(--ink)}
+  .menu-btn{display:none;background:none;border:0;font-size:1.5rem;cursor:pointer;color:var(--ink)}
+
+  /* hero */
+  .hero{padding:72px 0 96px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;right:-180px;top:-120px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,var(--indigo-soft),transparent 70%);z-index:-1}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:#e8f7ee;color:#167a43;border:1px solid #bfe8cf;padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:22px}
+  .badge i{width:8px;height:8px;border-radius:50%;background:#22a55a;box-shadow:0 0 0 4px rgba(34,165,90,.18);animation:pulse 1.8s infinite}
+  @keyframes pulse{50%{box-shadow:0 0 0 8px rgba(34,165,90,0)}}
+  .hero h1{font-size:clamp(2.4rem,5.4vw,4rem);font-weight:800}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .typed{font-family:"JetBrains Mono",monospace;color:var(--accent2);font-size:1.15rem;margin:16px 0 20px;min-height:1.7em}
+  .typed::after{content:"▍";animation:blink 1s steps(1) infinite;color:var(--accent)}
+  @keyframes blink{50%{opacity:0}}
+  .hero p.lead{font-size:1.12rem;color:var(--muted);max-width:560px}
+  .loc{margin:18px 0 30px;color:var(--muted);font-size:.93rem;display:flex;gap:8px;align-items:center}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .socials{display:flex;gap:10px;margin-top:28px}
+  .socials a{width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;transition:all .15s}
+  .socials a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+  .socials svg{width:19px;height:19px}
+  .photo-card{position:relative;justify-self:center}
+  .photo-card .frame{width:min(360px,80vw);aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:var(--bg2);box-shadow:var(--shadow);transform:rotate(2deg);border:6px solid #fff}
+  .photo-card .frame img{width:100%;height:100%;object-fit:cover}
+  .photo-card::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:28px;background:var(--accent-soft);z-index:-1;transform:rotate(-3deg)}
+  .float{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;box-shadow:var(--shadow);font-size:.82rem;line-height:1.3}
+  .float b{display:block;font-family:Sora;font-size:1.05rem}
+  .float.f1{left:-36px;bottom:40px}
+  .float.f2{right:-28px;top:34px}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-28px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-align:center}
+  .stat b{font-family:Sora;font-size:1.9rem;color:var(--accent2);display:block}
+  .stat span{color:var(--muted);font-size:.88rem}
+
+  /* services */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:transform .2s,box-shadow .2s,border-color .2s}
+  .svc:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+  .svc .ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.4rem;margin-bottom:18px;background:var(--accent-soft)}
+  .svc:nth-child(even) .ico{background:var(--indigo-soft)}
+  .svc h3{font-size:1.15rem;margin-bottom:8px}
+  .svc p{color:var(--muted);font-size:.95rem}
+
+  /* skills */
+  .alt{background:var(--bg2)}
+  .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .skill-col{background:var(--card);border-radius:var(--radius);padding:24px;border:1px solid var(--line)}
+  .skill-col h3{font-size:1rem;margin-bottom:14px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:.83rem;padding:5px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+
+  /* projects */
+  .proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .proj{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+  .proj:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .proj .thumb{height:190px;display:grid;place-items:center;font-size:3.4rem;position:relative;overflow:hidden}
+  .proj .thumb img{width:100%;height:100%;object-fit:cover}
+  .proj .tag{position:absolute;top:14px;left:14px;background:rgba(255,255,255,.92);font-size:.72rem;font-weight:600;padding:4px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.06em}
+  .proj .body{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .proj h3{font-size:1.2rem}
+  .proj p{color:var(--muted);font-size:.95rem}
+  .proj .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+  .proj .stack span{font-family:"JetBrains Mono",monospace;font-size:.74rem;color:var(--accent2);background:var(--indigo-soft);padding:3px 9px;border-radius:6px}
+  .proj .plinks{display:flex;gap:16px;font-weight:600;font-size:.9rem;color:var(--accent)}
+  .proj .plinks a:hover{text-decoration:underline}
+  .g1{background:linear-gradient(135deg,#ffe3d3,#fff3ea)}
+  .g2{background:linear-gradient(135deg,#dfe4ff,#f1f3ff)}
+  .g3{background:linear-gradient(135deg,#d9f3e5,#f0fbf5)}
+  .g4{background:linear-gradient(135deg,#fdf0c9,#fff9e8)}
+  .g5{background:linear-gradient(135deg,#f3dcf5,#fbf1fc)}
+
+  /* experience */
+  .timeline{position:relative;max-width:780px}
+  .timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .t-item{position:relative;padding-left:44px;margin-bottom:34px}
+  .t-item::before{content:"";position:absolute;left:4px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--card);border:3px solid var(--accent)}
+  .t-item .when{font-family:"JetBrains Mono",monospace;font-size:.8rem;color:var(--muted)}
+  .t-item h3{font-size:1.12rem;margin:4px 0 2px}
+  .t-item .org{color:var(--accent2);font-weight:600;font-size:.95rem}
+  .t-item p{color:var(--muted);font-size:.95rem;margin-top:6px}
+
+  /* publications */
+  .award{display:flex;gap:20px;align-items:center;background:var(--ink);color:#fff;border-radius:var(--radius);padding:26px 30px;margin-bottom:26px}
+  .award .trophy{font-size:2.4rem}
+  .award p{color:#c9cce3;font-size:.95rem}
+  .pubs{display:grid;gap:12px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;display:flex;justify-content:space-between;gap:20px;align-items:center}
+  .pub h4{font-family:Inter;font-weight:600;font-size:.98rem;line-height:1.4}
+  .pub small{color:var(--muted)}
+  .pub a{flex-shrink:0;font-weight:600;color:var(--accent);font-size:.88rem}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+  .step{padding:24px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);position:relative}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:Sora;font-weight:800;font-size:2rem;color:var(--accent-soft);-webkit-text-stroke:1px var(--accent);display:block;margin-bottom:8px}
+  .step h3{font-size:1.02rem;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:.9rem}
+
+  /* contact */
+  .contact-box{background:linear-gradient(135deg,var(--ink),#2b3170);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+  .contact-box h2{font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:14px}
+  .contact-box p{color:#c9cce3}
+  .c-list{display:grid;gap:12px}
+  .c-item{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:14px 18px;border-radius:14px;transition:background .15s}
+  .c-item:hover{background:rgba(255,255,255,.16)}
+  .c-item svg{width:20px;height:20px;flex-shrink:0}
+  .c-item small{display:block;color:#a9adcf;font-size:.75rem}
+  footer{padding:34px 0;text-align:center;color:var(--muted);font-size:.88rem}
+
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:960px){
+    .hero-grid,.contact-box{grid-template-columns:1fr}
+    .photo-card{order:-1}
+    .grid3,.skills{grid-template-columns:repeat(2,1fr)}
+    .steps,.stats{grid-template-columns:repeat(2,1fr)}
+    .stats{margin-top:0}
+  }
+  @media (max-width:720px){
+    .links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);padding:20px 4vw;border-bottom:1px solid var(--line)}
+    .links.open{display:flex}
+    .menu-btn{display:block}
+    nav .btn{display:none}
+    .grid3,.skills,.proj-grid,.steps{grid-template-columns:1fr}
+    .contact-box{padding:34px 24px}
+    .float{display:none}
+    .pub{flex-direction:column;align-items:flex-start}
+    section{padding:64px 0}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap">
+    <nav>
+      <a href="#" class="logo"><span class="mark">ST</span> Syed Tahir</a>
+      <div class="links" id="links">
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a href="#contact" class="btn btn-dark">Hire me →</a>
+      <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="badge"><i></i> Available for freelance & remote projects</div>
+      <h1>Hi, I'm Syed Tahir.<br>I build <em>smart AI</em> that works in the real world.</h1>
+      <div class="typed" id="typed"></div>
+      <p class="lead">Machine learning models, AI that runs on small devices, IoT systems and mobile apps. I take your idea from first prototype to a working product.</p>
+      <div class="loc">📍 Aveiro, Portugal · working with clients worldwide</div>
+      <div class="cta">
+        <a href="#contact" class="btn btn-primary">Start a project →</a>
+        <a href="#projects" class="btn btn-ghost">See my work</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/Tahirkazmi72" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a>
+        <a href="https://www.linkedin.com/in/syed-tahir-ali-shah-a1582897/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zM7.1 20.4H3.6V9h3.5v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a>
+        <a href="https://scholar.google.com/citations?user=zcKnGpAAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.8 3.9A9 9 0 0 1 12 10a9 9 0 0 1 7.2 3.4L24 9.5 12 0z"/></svg></a>
+        <a href="mailto:syedtahirkzm1@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
+      </div>
+    </div>
+    <div class="photo-card reveal">
+      <div class="frame"><img src="assets/profile-photo.webp" alt="Syed Tahir Ali Shah"></div>
+      <div class="float f1"><b>🏆 Best Paper</b>ICICT 2026, USA</div>
+      <div class="float f2"><b>30+</b>papers published</div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats reveal">
+    <div class="stat"><b>30+</b><span>published papers</span></div>
+    <div class="stat"><b>🏆 2026</b><span>Best Paper Award</span></div>
+    <div class="stat"><b>4</b><span>platforms: Python · Android · iOS · Web</span></div>
+    <div class="stat"><b>24h</b><span>reply time</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What I do</div>
+    <h2 class="sec-title">Services I offer</h2>
+    <p class="sec-sub">Clear communication, clean code and on-time delivery. Pick one service or combine several for a full solution.</p>
+    <div class="grid3">
+      <div class="svc reveal"><div class="ico">🧠</div><h3>Machine Learning & Deep Learning</h3><p>Classification, prediction and time series models in Python, from data cleaning to a trained, tested model.</p></div>
+      <div class="svc reveal"><div class="ico">👁️</div><h3>Computer Vision</h3><p>Image classification, face and object detection, drowsiness and gesture detection with OpenCV and CNNs.</p></div>
+      <div class="svc reveal"><div class="ico">🔌</div><h3>TinyML & Edge AI</h3><p>Small, fast models that run on ESP32, microcontrollers, wearables and phones, with no cloud needed.</p></div>
+      <div class="svc reveal"><div class="ico">📡</div><h3>IoT Systems</h3><p>Sensor data pipelines with MQTT, BLE, Flask and Docker, plus live dashboards to watch your data.</p></div>
+      <div class="svc reveal"><div class="ico">📱</div><h3>Mobile Apps (Flutter)</h3><p>Cross-platform Android and iOS apps, with BLE device connection and an admin web panel.</p></div>
+      <div class="svc reveal"><div class="ico">🧩</div><h3>Chrome Extensions & Web Tools</h3><p>Browser extensions and small web apps that save time and automate everyday work.</p></div>
+      <div class="svc reveal"><div class="ico">📊</div><h3>Data Analysis & Visualization</h3><p>Turn raw data into clear charts, insights and reports you can act on.</p></div>
+      <div class="svc reveal"><div class="ico">✍️</div><h3>Technical Writing</h3><p>Documentation, reports, LaTeX papers and literature reviews written clearly.</p></div>
+      <div class="svc reveal"><div class="ico">🎓</div><h3>Mentoring & Training</h3><p>One-to-one help with Python, ML and IoT projects for students and teams.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Toolbox</div>
+    <h2 class="sec-title">Skills & technologies</h2>
+    <p class="sec-sub">The tools I use every day to build and ship.</p>
+    <div class="skills">
+      <div class="skill-col reveal"><h3>🤖 AI / ML</h3><div class="chips"><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip">scikit-learn</span><span class="chip">XGBoost</span><span class="chip">CNN / LSTM</span><span class="chip">Transformers</span><span class="chip">OpenCV</span><span class="chip">Pandas</span></div></div>
+      <div class="skill-col reveal"><h3>🔌 Edge & IoT</h3><div class="chips"><span class="chip">TinyML</span><span class="chip">TFLite</span><span class="chip">ESP32</span><span class="chip">Arduino</span><span class="chip">MQTT</span><span class="chip">BLE</span><span class="chip">Wearable sensors</span><span class="chip">Digital Twins</span></div></div>
+      <div class="skill-col reveal"><h3>📱 Apps & Web</h3><div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">Android</span><span class="chip">JavaScript</span><span class="chip">HTML / CSS</span><span class="chip">Flask</span><span class="chip">Firebase</span><span class="chip">Chrome Extensions</span></div></div>
+      <div class="skill-col reveal"><h3>⚙️ Tools</h3><div class="chips"><span class="chip">Git & GitHub</span><span class="chip">Docker</span><span class="chip">CI/CD</span><span class="chip">Linux</span><span class="chip">LaTeX</span><span class="chip">Jupyter</span><span class="chip">SQL</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow">Portfolio</div>
+    <h2 class="sec-title">Selected projects</h2>
+    <p class="sec-sub">Real things I designed and built, from browser tools to smart e-bikes.</p>
+    <div class="proj-grid">
+      <article class="proj reveal">
+        <div class="thumb"><img src="assets/scholar-profile-insights.png" alt="Scholar Profile Insights screenshot"><span class="tag">Chrome Extension</span></div>
+        <div class="body">
+          <h3>Scholar Profile Insights</h3>
+          <p>A free Chrome extension that adds an insights panel to any Google Scholar profile: h/g/i10 indices, author position, journal quartiles, citation trends, profile health checks and exports. Everything runs in the browser.</p>
+          <div class="plinks"><a href="https://chromewebstore.google.com/detail/lelgjioblmbgejgbnmngijkhmlpeobii" target="_blank" rel="noopener">Add to Chrome ↗</a><a href="https://github.com/Tahirkazmi72/scholar-profile-insights" target="_blank" rel="noopener">Code ↗</a></div>
+          <div class="stack"><span>JavaScript</span><span>Chrome APIs</span><span>Data viz</span></div>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="thumb g1">🚲<span class="tag">Mobile App + IoT</span></div>
+        <div class="body">
+          <h3>MariaBike: Smart E-Bike App & Dashboard</h3>
+          <p>Flutter rider app (Android & iOS) that connects to the e-bike and a heart-rate wearable over BLE, streams data with MQTT, and shows a live dashboard. Comes with an admin website.</p>
+          <div class="plinks"><a href="https://github.com/Tahirkazmi72/maribike-admin" target="_blank" rel="noopener">Admin site code ↗</a></div>
+          <div class="stack"><span>Flutter</span><span>Dart</span><span>BLE</span><span>MQTT</span><span>Firebase</span></div>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="thumb g2">🧬<span class="tag">Digital Twin · Award</span></div>
+        <div class="body">
+          <h3>Physio-Digital Twin for Smart E-Bikes</h3>
+          <p>A digital twin that reads the rider's heart-rate variability in real time and adjusts the motor assist. In the pilot, cadence error dropped 56% and rider comfort rose 28%. Won the Best Paper Award at ICICT 2026.</p>
+          <div class="plinks"><a href="https://doi.org/10.1145/3803291.3803295" target="_blank" rel="noopener">Read paper ↗</a></div>
+          <div class="stack"><span>Python</span><span>Edge AI</span><span>MQTT</span><span>PID control</span></div>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="thumb g3">🛡️<span class="tag">Edge AI · ESP32</span></div>
+        <div class="body">
+          <h3>RideSafe-AI: Stress vs Exercise Detection</h3>
+          <p>Privacy-first AI pipeline across Python, Android and ESP32-S3 that tells apart physical effort and real stress from wearable signals. 96.3% accuracy on 10,800+ data windows.</p>
+          <div class="plinks"><a href="https://doi.org/10.3390/s26196334" target="_blank" rel="noopener">Read paper ↗</a></div>
+          <div class="stack"><span>XGBoost</span><span>Android</span><span>ESP32-S3</span><span>Signal processing</span></div>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="thumb g4">📡<span class="tag">IoT Backend</span></div>
+        <div class="body">
+          <h3>IoT Data Pipeline: MQTT + Flask + Docker</h3>
+          <p>Collects sensor messages over MQTT, stores and serves them through a Flask web app, all packaged with Docker so it runs anywhere in one command.</p>
+          <div class="plinks"><a href="https://github.com/Tahirkazmi72/mqtt-flask-docker" target="_blank" rel="noopener">Code ↗</a></div>
+          <div class="stack"><span>Python</span><span>Flask</span><span>MQTT</span><span>Docker</span></div>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="thumb g5">😴<span class="tag">Computer Vision</span></div>
+        <div class="body">
+          <h3>Driver Drowsiness Detection</h3>
+          <p>Watches the driver's eyes through a camera and raises an alert when signs of sleepiness appear, to help prevent fatigue-related accidents.</p>
+          <div class="plinks"><a href="https://github.com/Tahirkazmi72/Driver-Drowsie-System" target="_blank" rel="noopener">Code ↗</a></div>
+          <div class="stack"><span>Python</span><span>OpenCV</span><span>Deep learning</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Background</div>
+    <h2 class="sec-title">Experience</h2>
+    <p class="sec-sub">Engineering, teaching and IT work across Portugal and Pakistan.</p>
+    <div class="timeline">
+      <div class="t-item reveal"><div class="when">2023 – present</div><h3>Researcher & Developer: Smart Mobility Projects</h3><div class="org">University of Aveiro, Portugal</div><p>Build wearable-sensing systems, Edge AI models and the MariaBike Flutter app for rider-aware smart e-bikes. Work in multi-partner industry projects.</p></div>
+      <div class="t-item reveal"><div class="when">Mar 2023 – Jun 2023</div><h3>Research Assistant</h3><div class="org">Instituto Politécnico de Tomar, Portugal</div><p>Worked on a high-precision Virtual Reality simulator and IoT innovation projects.</p></div>
+      <div class="t-item reveal"><div class="when">Teaching</div><h3>Computer Science Instructor</h3><div class="org">University of Baltistan, Pakistan</div><p>Taught computer science courses and supervised student projects in AI, deep learning and IoT, such as real-time facial emotion recognition and IoT smart farming.</p></div>
+      <div class="t-item reveal"><div class="when">IT</div><h3>IT Manager</h3><div class="org">Binham Visa Agency, Islamabad</div><p>Managed the company's IT infrastructure, networks and day-to-day operations.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="wrap">
+    <div class="eyebrow">Proof of quality</div>
+    <h2 class="sec-title">Awards & publications</h2>
+    <p class="sec-sub">30+ peer-reviewed papers in journals such as MDPI Sensors and IEEE / ACM conferences.</p>
+    <div class="award reveal">
+      <div class="trophy">🏆</div>
+      <div><h3>Best Paper Award: ICICT 2026, Honolulu, USA</h3><p>"Physio-Digital Twin for Human-Centered IoT Mobility: A Proof-of-Concept Implementation on the E-Bike Platform"</p></div>
+    </div>
+    <div class="pubs">
+      <div class="pub reveal"><div><h4>Data-Minimizing Motion-Gated AI Decision Support for Electric Micro-Mobility</h4><small>Sensors, 2026</small></div><a href="https://doi.org/10.3390/s26196334" target="_blank" rel="noopener">Read ↗</a></div>
+      <div class="pub reveal"><div><h4>W'-Twin: Separating Cycling Power Prediction from Recovery Identification</h4><small>Sensors, 2026</small></div><a href="https://doi.org/10.3390/s26237607" target="_blank" rel="noopener">Read ↗</a></div>
+      <div class="pub reveal"><div><h4>The Micro-Mobility Sensing Gap: A Systematic Review of Physiological Safety Monitoring</h4><small>Sensors, 2026</small></div><a href="https://doi.org/10.3390/s26041110" target="_blank" rel="noopener">Read ↗</a></div>
+      <div class="pub reveal"><div><h4>Privacy-Preserving Edge-IoT Architecture for Physiology-Aware Smart Homes</h4><small>IEEE EEITE, 2026</small></div><a href="https://doi.org/10.1109/eeite69609.2026.11679604" target="_blank" rel="noopener">Read ↗</a></div>
+      <div class="pub reveal"><div><h4>Differentiating Physical Exertion from Psychological Stress Using Attention-Based Multi-Task Learning</h4><small>IEEE EEITE, 2026</small></div><a href="https://doi.org/10.1109/eeite69609.2026.11679620" target="_blank" rel="noopener">Read ↗</a></div>
+      <div class="pub reveal"><div><h4>Machine Learning-Based Network Intrusion Detection Using Random Committee Ensembles</h4><small>2025</small></div><a href="https://doi.org/10.5281/zenodo.17129656" target="_blank" rel="noopener">Read ↗</a></div>
+    </div>
+    <p style="margin-top:22px"><a class="btn btn-ghost" href="https://scholar.google.com/citations?user=zcKnGpAAAAAJ" target="_blank" rel="noopener">All papers on Google Scholar ↗</a></p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">How we work</div>
+    <h2 class="sec-title">Simple 4-step process</h2>
+    <p class="sec-sub">You always know what is happening with your project.</p>
+    <div class="steps">
+      <div class="step reveal"><h3>Discuss</h3><p>A short call or chat to understand your idea, goals and budget.</p></div>
+      <div class="step reveal"><h3>Plan</h3><p>A clear plan with milestones, timeline and a fixed or hourly price.</p></div>
+      <div class="step reveal"><h3>Build</h3><p>Regular updates and demos, so you can give feedback early.</p></div>
+      <div class="step reveal"><h3>Deliver</h3><p>Tested code, documentation and support after delivery.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <div>
+        <div class="eyebrow" style="color:#ffb08f">Let's work together</div>
+        <h2>Have a project in mind?</h2>
+        <p>Tell me what you want to build. I usually reply within 24 hours. Available for freelance, remote and part-time work.</p>
+        <p style="margin-top:24px"><a href="mailto:syedtahirkzm1@gmail.com?subject=Project%20inquiry" class="btn btn-primary">Email me →</a></p>
+      </div>
+      <div class="c-list">
+        <a class="c-item" href="mailto:syedtahirkzm1@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><div><small>Email</small>syedtahirkzm1@gmail.com</div></a>
+        <a class="c-item" href="https://www.linkedin.com/in/syed-tahir-ali-shah-a1582897/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zM7.1 20.4H3.6V9h3.5v11.4z"/></svg><div><small>LinkedIn</small>Syed Tahir Ali Shah</div></a>
+        <a class="c-item" href="https://github.com/Tahirkazmi72" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg><div><small>GitHub</small>Tahirkazmi72</div></a>
+        <div class="c-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-6.5 8-13a8 8 0 1 0-16 0c0 6.5 8 13 8 13z"/><circle cx="12" cy="9" r="3"/></svg><div><small>Location</small>Aveiro, Portugal · Remote worldwide</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> Syed Tahir Ali Shah · AI/ML Engineer & Developer</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // typing roles
+  const roles = ["AI / ML Engineer","Computer Vision Developer","TinyML & Edge AI Engineer","IoT Systems Developer","Flutter App Developer"];
+  const el = document.getElementById('typed');
+  let r = 0, i = 0, del = false;
+  (function tick(){
+    const w = roles[r];
+    el.textContent = w.slice(0, i);
+    if(!del && i < w.length){ i++; setTimeout(tick, 70); }
+    else if(!del){ del = true; setTimeout(tick, 1600); }
+    else if(i > 0){ i--; setTimeout(tick, 35); }
+    else { del = false; r = (r+1) % roles.length; setTimeout(tick, 300); }
+  })();
+  // header border on scroll
+  const hdr = document.querySelector('header');
+  addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 10));
+  // close mobile menu on click
+  document.querySelectorAll('#links a').forEach(a => a.addEventListener('click', () => document.getElementById('links').classList.remove('open')));
+  // reveal on scroll
+  const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(n => io.observe(n));
+</script>
+</body>
+</html>
