@@ -10,6 +10,10 @@ Website: [syedtahir.vercel.app](https://syedtahir.vercel.app)
 - Edge AI and IoT systems
 - Flutter mobile apps and Chrome extensions
 
+## Research funding
+
+**FCT PhD Research Grant: EMARIAB (2026–2029).** Principal Investigator of *EMbedded intelligent systems for A peRsonalIzed And sustainable moBility solution*, funded by FCT (Fundação para a Ciência e a Tecnologia), Portugal, and hosted by the University of Aveiro with industry partner MHS. Grant 2025.02573.BDANA. DOI: [10.54499/2025.02573.BDANA](https://doi.org/10.54499/2025.02573.BDANA) · [PTCRIS record](https://sciproj.ptcris.pt/106347DFA)
+
 ## Featured projects
 
 ### Scholar Profile Insights
